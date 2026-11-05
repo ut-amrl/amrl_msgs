@@ -1,4 +1,5 @@
 geometry_msgs/PoseStamped carrot
+string task            # language instruction for planners that take one (empty: none); a planner ignores what it does not use
 ---
 std_msgs/Bool success
 nav_msgs/Path path

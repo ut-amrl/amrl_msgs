@@ -7,6 +7,7 @@
 # Goal
 string task                             # instruction rendered into the prompt; empty = the node's default
 geometry_msgs/PoseStamped goal          # target, any TF frame; transformed into the robot frame at the image
+nav_msgs/Path route                     # OSM planner route from its start (any TF frame); empty = use `goal` alone
 builtin_interfaces/Time stamp           # request time: plan from the newest image at or before it (zero = latest)
 ---
 # Result
