@@ -44,6 +44,7 @@ elseif(${ROS_VERSION} EQUAL "2")
     "msg/ErrorReport.msg"
     "msg/ForesightPlannerMsg.msg"
     "msg/GPSArrayMsg.msg"
+    "msg/GPSAccuracy.msg"
     "msg/GPSMsg.msg"
     "msg/HumanStateArrayMsg.msg"
     "msg/HumanStateMsg.msg"
